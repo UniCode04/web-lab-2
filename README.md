@@ -12,4 +12,4 @@
 ![Успіх](screenshots/success.png)
 
 ### Помилки заповнення
-![Помилка](screenshots/error.png)
+![Помилка](screenshots/errors.png)
